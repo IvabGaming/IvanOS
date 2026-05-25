@@ -1,0 +1,9 @@
+# Ignore local Node packages used to run the OS shell
+node_modules/
+
+# Ignore runtime caches and system temporary file generation
+.tmp/
+
+# Ignore macOS host volume index artifacts
+.DS_Store
+._*
